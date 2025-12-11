@@ -3,7 +3,7 @@
   - [[Home]]
   - [[Getting Started]]
   - [[Architecture]]
-  - [[API Reference]]
+  - [[API-Reference]]
   - [[Contributing Guide]]
   - [[Troubleshooting]]
 
