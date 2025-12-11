@@ -4,7 +4,7 @@
   - [[Getting Started]]
   - [[Architecture]]
   - [[API-Reference]]
-  - [[Contributing Guide]]
+  - [[Contributing-Guide]]
   - [[Troubleshooting]]
 
   ### 🔗 Links
