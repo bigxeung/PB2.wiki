@@ -1,4 +1,4 @@
-# Contributing Guide
+# Contributing-Guide
 
   ## Git Flow 브랜치 전략
 
